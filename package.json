@@ -1,0 +1,11 @@
+{
+  "name": "fe-printing-sitio",
+  "private": true,
+  "description": "Sitio web de F-E Printing",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
